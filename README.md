@@ -2,7 +2,7 @@
 
 ## Overview
 
-ScoutIQ is a football analytics platform built using Python and Power BI.
+FootyInsights is a football analytics platform built using Python and Power BI.
 
 The project provides:
 
